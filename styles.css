@@ -1,0 +1,343 @@
+/* ESTILOS GERAIS - TEMA ESCURO */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-color: #2a2a3a;  /* FUNDO ESCURO MÉDIO */
+    color: #ffffff;  /* LETRAS BRANCAS */
+    line-height: 1.6;
+    padding-top: 80px; /* Espaço para navbar fixa */
+}
+
+/* ===== NAVBAR ===== */
+.navbar {
+    background-color: #1a1a2e !important;
+    padding: 15px 0;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.3);
+    border-bottom: 3px solid #00ff88;
+}
+
+.navbar-brand {
+    font-size: 1.8rem;
+    font-weight: bold;
+    color: #00ff88 !important;
+}
+
+.navbar-brand i {
+    margin-right: 10px;
+}
+
+.nav-link {
+    color: #ffffff !important;
+    font-weight: 500;
+    margin: 0 10px;
+    transition: all 0.3s;
+}
+
+.nav-link:hover {
+    color: #00ff88 !important;
+    transform: translateY(-2px);
+}
+
+.nav-link.active {
+    color: #00ff88 !important;
+    border-bottom: 2px solid #00ff88;
+}
+
+/* ===== HERO SECTIONS ===== */
+.hero-section {
+    background: linear-gradient(rgba(42, 42, 58, 0.85), rgba(26, 26, 46, 0.9));
+    padding: 120px 20px;
+    text-align: center;
+    border-bottom: 3px solid #00ff88;
+}
+
+.hero-section h1 {
+    font-size: 3.2rem;
+    font-weight: 800;
+    margin-bottom: 20px;
+    color: #ffffff;
+    text-shadow: 2px 2px 8px rgba(0, 0, 0, 0.5);
+}
+
+.hero-section .lead {
+    font-size: 1.4rem;
+    color: #cccccc;
+    max-width: 700px;
+    margin: 0 auto 30px;
+}
+
+/* ===== BOTÕES ===== */
+.btn-primary {
+    background-color: #00ff88;
+    border-color: #00ff88;
+    color: #1a1a2e;
+    font-weight: bold;
+    padding: 12px 35px;
+    border-radius: 50px;
+    transition: all 0.3s;
+    font-size: 1.1rem;
+}
+
+.btn-primary:hover {
+    background-color: #00cc6a;
+    border-color: #00cc6a;
+    transform: translateY(-3px);
+    box-shadow: 0 8px 20px rgba(0, 255, 136, 0.3);
+}
+
+/* ===== SEÇÕES ===== */
+section {
+    padding: 80px 0;
+}
+
+h2 {
+    color: #00ff88;  /* Verde para títulos */
+    font-weight: 700;
+    margin-bottom: 40px;
+    text-align: center;
+    position: relative;
+    font-size: 2.5rem;
+}
+
+h2::after {
+    content: '';
+    position: absolute;
+    bottom: -15px;
+    left: 50%;
+    transform: translateX(-50%);
+    width: 100px;
+    height: 4px;
+    background-color: #00ff88;
+    border-radius: 2px;
+}
+
+p {
+    color: #dddddd;  /* Cinza claro para parágrafos */
+    font-size: 1.1rem;
+    margin-bottom: 15px;
+}
+
+/* ===== CARDS ===== */
+.card {
+    background-color: #3a3a4a;  /* Card escuro */
+    border: 1px solid #4a4a5a;
+    border-radius: 12px;
+    overflow: hidden;
+    transition: all 0.3s;
+    color: #ffffff;
+}
+
+.card:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 15px 30px rgba(0, 255, 136, 0.15);
+    border-color: #00ff88;
+}
+
+.card-title {
+    color: #00ff88;
+    font-weight: 700;
+    font-size: 1.4rem;
+}
+
+.card-text {
+    color: #cccccc;
+}
+
+.card-img-top {
+    height: 200px;
+    object-fit: cover;
+}
+
+/* ===== CAROUSEL ===== */
+.carousel {
+    border-radius: 15px;
+    overflow: hidden;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.4);
+}
+
+.carousel-item img {
+    height: 400px;
+    object-fit: cover;
+}
+
+.carousel-control-prev-icon,
+.carousel-control-next-icon {
+    background-color: rgba(0, 255, 136, 0.7);
+    border-radius: 50%;
+    padding: 20px;
+    background-size: 60%;
+}
+
+/* ===== ACCORDION (Página Mapas) ===== */
+.accordion-button {
+    background-color: #3a3a4a !important;
+    color: #ffffff !important;
+    font-weight: 600;
+    border: 1px solid #4a4a5a;
+}
+
+.accordion-button:not(.collapsed) {
+    background-color: #2a2a3a !important;
+    color: #00ff88 !important;
+    border-color: #00ff88;
+}
+
+.accordion-body {
+    background-color: #3a3a4a;
+    color: #dddddd;
+    border: 1px solid #4a4a5a;
+    border-top: none;
+}
+
+.accordion-item {
+    border: 1px solid #4a4a5a;
+    margin-bottom: 10px;
+    border-radius: 8px !important;
+    overflow: hidden;
+}
+
+/* ===== BADGES ===== */
+.badge {
+    padding: 8px 15px;
+    font-size: 0.9rem;
+    border-radius: 20px;
+}
+
+/* ===== LISTAS ===== */
+ul {
+    color: #dddddd;
+    padding-left: 20px;
+}
+
+li {
+    margin-bottom: 8px;
+}
+
+/* ===== FOOTER ===== */
+footer {
+    background-color: #1a1a2e;
+    color: #aaaaaa;
+    padding: 40px 0;
+    border-top: 3px solid #00ff88;
+    margin-top: 60px;
+}
+
+footer p {
+    color: #aaaaaa;
+    margin: 5px 0;
+}
+
+/* ===== LINKS ===== */
+a {
+    color: #00ff88;
+    text-decoration: none;
+    transition: color 0.3s;
+}
+
+a:hover {
+    color: #00cc6a;
+    text-decoration: underline;
+}
+
+/* ===== CORES DE FUNDO ALTERNATIVAS ===== */
+.bg-light {
+    background-color: #3a3a4a !important;  /* Substitui o cinza claro por escuro */
+    color: #ffffff;
+}
+
+.bg-dark {
+    background-color: #1a1a2e !important;
+}
+
+/* ===== ÍCONES ===== */
+.fa-3x {
+    color: #00ff88;
+    margin-bottom: 20px;
+}
+
+/* ===== RESPONSIVIDADE ===== */
+@media (max-width: 768px) {
+    body {
+        padding-top: 70px;
+    }
+    
+    .hero-section {
+        padding: 80px 20px;
+    }
+    
+    .hero-section h1 {
+        font-size: 2.2rem;
+    }
+    
+    .hero-section .lead {
+        font-size: 1.1rem;
+    }
+    
+    section {
+        padding: 60px 0;
+    }
+    
+    h2 {
+        font-size: 2rem;
+    }
+    
+    .card {
+        margin-bottom: 20px;
+    }
+}
+
+@media (max-width: 576px) {
+    .hero-section h1 {
+        font-size: 1.8rem;
+    }
+    
+    .btn-primary {
+        padding: 10px 25px;
+        font-size: 1rem;
+    }
+    
+    h2 {
+        font-size: 1.8rem;
+    }
+}
+
+/* ===== ESTILOS ESPECÍFICOS PARA SKINS ===== */
+.skins.html .badge {
+    font-size: 0.8rem;
+}
+
+/* ===== ESTILOS ESPECÍFICOS PARA MAPAS ===== */
+.mapas.html .card {
+    border: 2px solid #4a4a5a;
+}
+
+.mapas.html .card:hover {
+    border-color: #00ff88;
+}
+
+/* ===== UTILITÁRIOS ===== */
+.text-muted {
+    color: #888888 !important;
+}
+
+.text-center {
+    text-align: center;
+}
+
+.mb-4 {
+    margin-bottom: 1.5rem !important;
+}
+
+.mb-5 {
+    margin-bottom: 3rem !important;
+}
+
+.py-5 {
+    padding-top: 3rem !important;
+    padding-bottom: 3rem !important;
+}

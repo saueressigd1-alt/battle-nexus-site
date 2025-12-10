@@ -1,0 +1,204 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Skins & Personalização- Battle Nexus</title>
+    <!-- Bootstrap CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <!-- CSS Personalizado -->
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <!-- Navbar (IGUAL À HOME) -->
+    <nav class="navbar navbar-expand-lg navbar-dark bg-dark fixed-top">
+        <div class="container">
+            <a class="navbar-brand" href="index.html">
+                <i class="fas fa-gamepad"></i> Battle Nexus
+            </a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item">
+                        <a class="nav-link" href="index.html">Home</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link active" href="skins.html">Skins & Personalização</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="mapas.html">Mapas & Estratégias</a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section Skins -->
+    <header class="hero-section" style="background: linear-gradient(rgba(15,15,26,0.9), rgba(26,26,46,0.9)), url('https://images.unsplash.com/photo-1511512578047-dfb367046420?ixlib=rb-4.0.3&auto=format&fit=crop&w=1920&q=80');">
+        <div class="container text-center">
+            <h1 class="display-4">Skins & Personalização</h1>
+            <p class="lead">Personalize seu personagem com skins lendárias e itens exclusivos</p>
+        </div>
+    </header>
+
+    <!-- Seção Introdução -->
+    <section class="py-5">
+        <div class="container">
+            <div class="row">
+                <div class="col-lg-8 mx-auto text-center">
+                    <p>As skins são mais do que simples aparências em Battle Nexus. Cada skin conta uma história, representa uma temporada especial ou homenageia colaborações épicas. Colecione, troque e exiba suas skins favoritas para se destacar no campo de batalha.</p>
+                    <p>Com novas skins adicionadas a cada temporada, há sempre algo novo para descobrir e adicionar à sua coleção pessoal. Desde skins raras de edições limitadas até personalizações divertidas de eventos sazonais, há opções para todos os estilos de jogo.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Cards de Skins (COMPONENTE BOOTSTRAP) -->
+    <section class="py-5 bg-light">
+        <div class="container">
+            <h2 class="text-center mb-5">Skins em Destaque</h2>
+            <div class="row">
+                <!-- Skin 1 -->
+                <div class="col-md-4 mb-4">
+                    <div class="card h-100">
+                        <img src="https://images.unsplash.com/photo-1542751371-adc38448a05e?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80" class="card-img-top" alt="Shadow Assassin" style="height: 250px; object-fit: cover;">
+                        <div class="card-body">
+                            <h5 class="card-title">Shadow Assassin</h5>
+                            <p class="card-text"><strong>Raridade:</strong> Lendária</p>
+                            <p class="card-text">Skin exclusiva da Temporada 5. Movimentos furtivos e efeitos de partículas sombrias. Inclui picareta e asa-delta combinando.</p>
+                            <div class="d-flex justify-content-between align-items-center">
+                                <span class="badge bg-success">Disponível</span>
+                                <small class="text-muted">2.500 V-Bucks</small>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Skin 2 -->
+                <div class="col-md-4 mb-4">
+                    <div class="card h-100">
+                        <img src="https://images.unsplash.com/photo-1552820728-8b83bb6b773f?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80" class="card-img-top" alt="Neon Warrior" style="height: 250px; object-fit: cover;">
+                        <div class="card-body">
+                            <h5 class="card-title">Neon Warrior</h5>
+                            <p class="card-text"><strong>Raridade:</strong> Épica</p>
+                            <p class="card-text">Skin futurista com efeitos luminescentes que brilham no escuro. Parte do pacote Cyberpunk 2077 crossover.</p>
+                            <div class="d-flex justify-content-between align-items-center">
+                                <span class="badge bg-success">Disponível</span>
+                                <small class="text-muted">1.800 V-Bucks</small>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Skin 3 -->
+                <div class="col-md-4 mb-4">
+                    <div class="card h-100">
+                        <img src="https://images.unsplash.com/photo-1511512578047-dfb367046420?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80" class="card-img-top" alt="Arctic Explorer" style="height: 250px; object-fit: cover;">
+                        <div class="card-body">
+                            <h5 class="card-title">Arctic Explorer</h5>
+                            <p class="card-text"><strong>Raridade:</strong> Rara</p>
+                            <p class="card-text">Skin temática de inverno com roupas térmicas e equipamentos de sobrevivência. Ideal para mapas nevados.</p>
+                            <div class="d-flex justify-content-between align-items-center">
+                                <span class="badge bg-warning">Edição Limitada</span>
+                                <small class="text-muted">1.200 V-Bucks</small>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Skin 4 -->
+                <div class="col-md-4 mb-4">
+                    <div class="card h-100">
+                        <img src="https://images.unsplash.com/photo-1542751371-adc38448a05e?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80" class="card-img-top" alt="Cyber Samurai" style="height: 250px; object-fit: cover;">
+                        <div class="card-body">
+                            <h5 class="card-title">Cyber Samurai</h5>
+                            <p class="card-text"><strong>Raridade:</strong> Lendária</p>
+                            <p class="card-text">Fusão entre tecnologia futurista e tradição japonesa. Inclui katana energética como picareta.</p>
+                            <div class="d-flex justify-content-between align-items-center">
+                                <span class="badge bg-danger">Esgotada</span>
+                                <small class="text-muted">3.000 V-Bucks</small>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Skin 5 -->
+                <div class="col-md-4 mb-4">
+                    <div class="card h-100">
+                        <img src="https://images.unsplash.com/photo-1552820728-8b83bb6b773f?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80" class="card-img-top" alt="Phoenix Reborn" style="height: 250px; object-fit: cover;">
+                        <div class="card-body">
+                            <h5 class="card-title">Phoenix Reborn</h5>
+                            <p class="card-text"><strong>Raridade:</strong> Mítica</p>
+                            <p class="card-text">Skin com efeitos de fogo animados e asas de fênix. Transforma-se ao obter vitórias consecutivas.</p>
+                            <div class="d-flex justify-content-between align-items-center">
+                                <span class="badge bg-success">Disponível</span>
+                                <small class="text-muted">4.500 V-Bucks</small>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Skin 6 -->
+                <div class="col-md-4 mb-4">
+                    <div class="card h-100">
+                        <img src="https://images.unsplash.com/photo-1511512578047-dfb367046420?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80" class="card-img-top" alt="Stealth Ops" style="height: 250px; object-fit: cover;">
+                        <div class="card-body">
+                            <h5 class="card-title">Stealth Ops</h5>
+                            <p class="card-text"><strong>Raridade:</strong> Épica</p>
+                            <p class="card-text">Skin militar com camuflagem adaptativa ao ambiente. Ideal para jogadores estratégicos e furtivos.</p>
+                            <div class="d-flex justify-content-between align-items-center">
+                                <span class="badge bg-success">Disponível</span>
+                                <small class="text-muted">1.500 V-Bucks</small>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Seção de Como Obter -->
+    <section class="py-5">
+        <div class="container">
+            <h2 class="text-center mb-4">Como Obter Skins</h2>
+            <div class="row">
+                <div class="col-md-6">
+                    <h4><i class="fas fa-shopping-cart text-primary me-2"></i> Loja do Jogo</h4>
+                    <p>A loja rotativa oferece skins diferentes a cada 24 horas. Fique atento às ofertas especiais de pacotes e bundles com desconto.</p>
+                    <p>As skins da loja podem ser adquiridas com V-Bucks, a moeda virtual do jogo.</p>
+                </div>
+                <div class="col-md-6">
+                    <h4><i class="fas fa-trophy text-warning me-2"></i> Batalha Pass</h4>
+                    <p>O passe de batalha oferece mais de 100 níveis de recompensas, incluindo skins exclusivas que não estarão disponíveis na loja.</p>
+                    <p>Complete missões diárias e semanais para subir de nível e desbloquear todas as recompensas.</p>
+                </div>
+            </div>
+            <div class="row mt-4">
+                <div class="col-md-6">
+                    <h4><i class="fas fa-gift text-success me-2"></i> Eventos Especiais</h4>
+                    <p>Participe de eventos limitados como Halloween, Natal e colaborações especiais para ganhar skins exclusivas gratuitas.</p>
+                </div>
+                <div class="col-md-6">
+                    <h4><i class="fas fa-users text-info me-2"></i> Presentes entre Amigos</h4>
+                    <p>Jogadores podem presentear skins uns aos outros. Uma ótima maneira de compartilhar itens com seu esquadrão.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-dark text-white py-4">
+        <div class="container text-center">
+            <p>&copy; 2025 Battle Nexus. Projeto para atividade de Front-End.</p>
+            <p>Desenvolvido por [LAVINIA DIAS SAUERESSIG]</p>
+            <p>Tema: Jogos estilo Fortnite - Battle Royale</p>
+        </div>
+    </footer>
+
+    <!-- Bootstrap JS -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>

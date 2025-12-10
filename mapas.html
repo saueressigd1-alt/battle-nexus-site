@@ -1,0 +1,288 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mapas & Estratégias - Battle Nexus</title>
+    <!-- Bootstrap CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <!-- CSS Personalizado -->
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <!-- Navbar -->
+    <nav class="navbar navbar-expand-lg navbar-dark bg-dark fixed-top">
+        <div class="container">
+            <a class="navbar-brand" href="index.html">
+                <i class="fas fa-gamepad"></i> Battle Nexus
+            </a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item">
+                        <a class="nav-link" href="index.html">Home</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="skins.html">Skins & Personalização</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link active" href="mapas.html">Mapas & Estratégias</a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section Mapas -->
+    <header class="hero-section" style="background: linear-gradient(rgba(15,15,26,0.9), rgba(26,26,46,0.9)), url('https://images.unsplash.com/photo-1542751371-adc38448a05e?ixlib=rb-4.0.3&auto=format&fit=crop&w=1920&q=80');">
+        <div class="container text-center">
+            <h1 class="display-4">Mapas & Estratégias</h1>
+            <p class="lead">Domine o campo de batalha com guias detalhados e táticas vencedoras</p>
+        </div>
+    </header>
+
+    <!-- Introdução -->
+    <section class="py-5">
+        <div class="container">
+            <div class="row">
+                <div class="col-lg-10 mx-auto">
+                    <p>Conhecer o mapa é tão importante quanto ter boa pontaria em Battle Nexus. Cada localização oferece recursos diferentes, loot de variadas qualidades e oportunidades estratégicas únicas. Nesta página, você encontrará guias completos para dominar as principais áreas do mapa atual e dicas para adaptar sua estratégia conforme a zona segura se move.</p>
+                    <p>Além disso, reunimos as melhores táticas de construção, rotações seguras e posicionamento para ajudá-lo a vencer mais partidas. Seja você um jogador agressivo que busca combates constantes ou um estrategista paciente que prefere sobreviver até as fases finais, há uma abordagem ideal para seu estilo.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Mapas Principais -->
+    <section class="py-5 bg-light">
+        <div class="container">
+            <h2 class="text-center mb-5">Principais Mapas</h2> 
+            <div class="row">
+                <!-- Mapa 1 -->
+                <div class="col-md-6 mb-4">
+                    <div class="card h-100">
+                        <img src="https://images.unsplash.com/photo-1552820728-8b83bb6b773f?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" class="card-img-top" alt="Neo-Tóquio" style="height: 250px; object-fit: cover;">
+                        <div class="card-body">
+                            <h4 class="card-title">Neo-Tóquio</h4>
+                            <p><strong>Tipo:</strong> Urbano/Futurista</p>
+                            <p><strong>Loot:</strong> Alto risco, alta recompensa</p>
+                            <p>O coração da tecnologia no jogo. Arranha-céus interconectados por túneis de gravidade zero. Ideal para combates verticais e estratégias de mobilidade. Possui os melhores loots do jogo, mas também concentra a maior quantidade de jogadores no início da partida.</p>
+                            <ul>
+                                <li><strong>Ponto de Pouso Recomendado:</strong> Torre Cybernética</li>
+                                <li><strong>Recursos Abundantes:</strong> Metal, Componentes Eletrônicos</li>
+                                <li><strong>Dificuldade:</strong> Alta</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Mapa 2 -->
+                <div class="col-md-6 mb-4">
+                    <div class="card h-100">
+                        <img src="https://images.unsplash.com/photo-1511512578047-dfb367046420?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" class="card-img-top" alt="Floresta Ancestral" style="height: 250px; object-fit: cover;">
+                        <div class="card-body">
+                            <h4 class="card-title">Floresta Ancestral</h4>
+                            <p><strong>Tipo:</strong> Floresta/Ruínas</p>
+                            <p><strong>Loot:</strong> Médio, distribuído</p>
+                            <p>Uma floresta densa com ruínas antigas e árvores gigantescas. Oferece ampla cobertura natural e esconderijos. A vegetação densa permite abordagens furtivas, mas a visibilidade reduzida exige atenção constante aos sons do ambiente.</p>
+                            <ul>
+                                <li><strong>Ponto de Pouso Recomendado:</strong> Templo das Raízes</li>
+                                <li><strong>Recursos Abundantes:</strong> Madeira, Frutas Curativas</li>
+                                <li><strong>Dificuldade:</strong> Média</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Mapa 3 -->
+                <div class="col-md-6 mb-4">
+                    <div class="card h-100">
+                        <img src="https://images.unsplash.com/photo-1542751371-adc38448a05e?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" class="card-img-top" alt="Deserto Aurora" style="height: 250px; object-fit: cover;">
+                        <div class="card-body">
+                            <h4 class="card-title">Deserto Aurora</h4>
+                            <p><strong>Tipo:</strong> Deserto/Cânions</p>
+                            <p><strong>Loot:</strong> Variável, escasso</p>
+                            <p>Vastas dunas intercaladas com cânions profundos e oásis ocultos. A visibilidade é excelente durante o dia, mas a falta de cobertura exige construção rápida de defesas. À noite, as auroras criam campos de energia que alteram as regras do jogo.</p>
+                            <ul>
+                                <li><strong>Ponto de Pouso Recomendado:</strong> Oásis Cibernético</li>
+                                <li><strong>Recursos Abundantes:</strong> Pedra, Água (recuperação)</li>
+                                <li><strong>Dificuldade:</strong> Média-Alta</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Mapa 4 -->
+                <div class="col-md-6 mb-4">
+                    <div class="card h-100">
+                        <img src="https://images.unsplash.com/photo-1552820728-8b83bb6b773f?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" class="card-img-top" alt="Base Ártica" style="height: 250px; object-fit: cover;">
+                        <div class="card-body">
+                            <h4 class="card-title">Base Ártica</h4>
+                            <p><strong>Tipo:</strong> Neve/Instalações</p>
+                            <p><strong>Loot:</strong> Concentrado em bases</p>
+                            <p>Uma paisagem gelada com bases militares abandonadas e laboratórios secretos. A neve acumulada reduz a velocidade de movimento, mas permite rastrear oponentes. Tempestades de neve periódicas reduzem a visibilidade e causam dano por frio.</p>
+                            <ul>
+                                <li><strong>Ponto de Pouso Recomendado:</strong> Complexo Sigma</li>
+                                <li><strong>Recursos Abundantes:</strong> Metal, Equipamentos Térmicos</li>
+                                <li><strong>Dificuldade:</strong> Alta</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Estratégias -->
+    <section class="py-5">
+        <div class="container">
+            <h2 class="text-center mb-5">Estratégias Vencedoras</h2>
+            
+            <!-- Accordion Bootstrap (COMPONENTE EXTRA) -->
+            <div class="accordion" id="estrategiasAccordion">
+                
+                <!-- Item 1 -->
+                <div class="accordion-item">
+                    <h2 class="accordion-header">
+                        <button class="accordion-button" type="button" data-bs-toggle="collapse" data-bs-target="#estrategia1">
+                            <i class="fas fa-user-shield me-2"></i> Estratégia Defensiva (Tartaruga)
+                        </button>
+                    </h2>
+                    <div id="estrategia1" class="accordion-collapse collapse show" data-bs-parent="#estrategiasAccordion">
+                        <div class="accordion-body">
+                            <p><strong>Objetivo:</strong> Sobreviver até as fases finais evitando combates desnecessários.</p>
+                            <p><strong>Como funciona:</strong></p>
+                            <ul>
+                                <li>Pouse em áreas periféricas com loot moderado</li>
+                                <li>Colete recursos abundantemente (prioridade: madeira e metal)</li>
+                                <li>Movimente-se pelas bordas da zona segura</li>
+                                <li>Construa fortalezas defensivas em colinas ou edifícios</li>
+                                <li>Use snipers para eliminar oponentes à distância</li>
+                            </ul>
+                            <p><strong>Vantagens:</strong> Alta taxa de sobrevivência, menos estresse, ideal para jogadores iniciantes.</p>
+                            <p><strong>Desvantagens:</strong> Poucas eliminações, dependência da zona segura, loot limitado.</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Item 2 -->
+                <div class="accordion-item">
+                    <h2 class="accordion-header">
+                        <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#estrategia2">
+                            <i class="fas fa-fire me-2"></i> Estratégia Agressiva (Caçador)
+                        </button>
+                    </h2>
+                    <div id="estrategia2" class="accordion-collapse collapse" data-bs-parent="#estrategiasAccordion">
+                        <div class="accordion-body">
+                            <p><strong>Objetivo:</strong> Maximizar eliminações e dominar o mapa pelo combate.</p>
+                            <p><strong>Como funciona:</strong></p>
+                            <ul>
+                                <li>Pouse em hotspots com alto tráfego de jogadores</li>
+                                <li>Priorize armas de curto alcance (escopetas, SMGs)</li>
+                                <li>Siga o som de tiros para encontrar combates</li>
+                                <li>Use veículos para rotas rápidas entre áreas</li>
+                                <li>Mantenha pressão constante sobre oponentes</li>
+                            </ul>
+                            <p><strong>Vantagens:</strong> Loot abundante, experiência de combate, recompensas por eliminação.</p>
+                            <p><strong>Desvantagens:</strong> Alto risco, recursos consumidos rapidamente, necessidade de habilidade técnica.</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Item 3 -->
+                <div class="accordion-item">
+                    <h2 class="accordion-header">
+                        <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#estrategia3">
+                            <i class="fas fa-sync-alt me-2"></i> Estratégia Híbrida (Adaptativo)
+                        </button>
+                    </h2>
+                    <div id="estrategia3" class="accordion-collapse collapse" data-bs-parent="#estrategiasAccordion">
+                        <div class="accordion-body">
+                            <p><strong>Objetivo:</strong> Balancear sobrevivência e combates conforme a situação.</p>
+                            <p><strong>Como funciona:</strong></p>
+                            <ul>
+                                <li>Pouse em áreas medianas com 2-3 oponentes</li>
+                                <li>Equilibre armas de curto e longo alcance</li>
+                                <li>Avalie cada situação antes de engajar</li>
+                                <li>Use construções tanto para defesa quanto para ofensiva</li>
+                                <li>Mude de estratégia conforme a fase da partida</li>
+                            </ul>
+                            <p><strong>Vantagens:</strong> Versatilidade, adaptação a qualquer cenário, bom para jogadores intermediários.</p>
+                            <p><strong>Desvantagens:</strong> Requer bom julgamento, decisões mais complexas.</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Item 4 -->
+                <div class="accordion-item">
+                    <h2 class="accordion-header">
+                        <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#estrategia4">
+                            <i class="fas fa-users me-2"></i> Estratégia em Esquadrão (Time Play)
+                        </button>
+                    </h2>
+                    <div id="estrategia4" class="accordion-collapse collapse" data-bs-parent="#estrategiasAccordion">
+                        <div class="accordion-body">
+                            <p><strong>Objetivo:</strong> Maximizar a sinergia do time para dominar a partida.</p>
+                            <p><strong>Como funciona:</strong></p>
+                            <ul>
+                                <li>Designe funções específicas (atirador, construtor, suporte, agressor)</li>
+                                <li>Comunicação constante via chat de voz</li>
+                                <li>Compartilhamento de recursos e itens</li>
+                                <li>Revivas prioritárias em combates</li>
+                                <li>Estratégias de flanqueamento coordenadas</li>
+                            </ul>
+                            <p><strong>Vantagens:</strong> Maior poder de fogo, suporte em combates, divisão de tarefas.</p>
+                            <p><strong>Desvantagens:</strong> Dependência da coordenação, possíveis conflitos.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Dicas Rápidas -->
+    <section class="py-5 bg-light">
+        <div class="container">
+            <h2 class="text-center mb-4">Dicas Essenciais</h2>
+            <div class="row">
+                <div class="col-md-4 mb-3">
+                    <div class="text-center p-3">
+                        <i class="fas fa-ear-deaf text-primary fa-3x mb-3"></i>
+                        <h4>Use Fones de Ouvido</h4>
+                        <p>O áudio posicional é crucial para localizar oponentes, especialmente em construções.</p>
+                    </div>
+                </div>
+                <div class="col-md-4 mb-3">
+                    <div class="text-center p-3">
+                        <i class="fas fa-boxes text-success fa-3x mb-3"></i>
+                        <h4>Gerenciamento de Inventário</h4>
+                        <p>Mantenha balanceado: armas, munição, materiais de construção e itens de cura.</p>
+                    </div>
+                </div>
+                <div class="col-md-4 mb-3">
+                    <div class="text-center p-3">
+                        <i class="fas fa-compass text-warning fa-3x mb-3"></i>
+                        <h4>Conheça as Rotas</h4>
+                        <p>Planeje rotas de fuga e avanço antes de se mover, especialmente em áreas abertas.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-dark text-white py-4">
+        <div class="container text-center">
+            <p>&copy; 2025 Battle Nexus. Projeto para atividade de Front-End.</p>
+            <p>Desenvolvido por [LAVINIA DIAS SAUERESSIG]</p>
+            <p>Tema: Jogos estilo Fortnite - Battle Royale</p>
+        </div>
+    </footer>
+
+    <!-- Bootstrap JS -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
